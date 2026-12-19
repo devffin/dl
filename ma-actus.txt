@@ -1,3 +1,4 @@
+/// JOYEUSES FETES ! \\\
 - [NETWORK] AIRBENZTV Network abandonne Duck DNS
 - [FREEVM] A partir du 1er octobre, toutes les demandes devront être faites via LNET.
 - [TELE] Lib3 s'est lance sans souci
