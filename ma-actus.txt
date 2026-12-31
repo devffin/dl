@@ -1,6 +1,5 @@
-/// JOYEUSES FETES ! \\\
-- [NETWORK] AIRBENZTV Network abandonne Duck DNS
+/// BONNE ANNEE ! \\\
 - [FREEVM] A partir du 1er octobre, toutes les demandes devront être faites via LNET.
-- [TELE] Lib3 s'est lance sans souci
+- [TELE] M12 a eu un derapage en direct lie avec AIRBENZ.
 - [COMMUNAUTE] Rejoignez notre communaute Discord : https://discord.gg/qDTtWvnG8Y
-- [COMMUNAUTE] AIRBENZTV Network : airbenz.duckdns.org (bientot plus dispo)
+- [COMMUNAUTE] AIRBENZTV Network : airbenz.duckdns.org
